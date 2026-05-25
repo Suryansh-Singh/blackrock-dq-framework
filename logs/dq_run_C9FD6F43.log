@@ -1,0 +1,165 @@
+2026-05-23 09:55:18  INFO      [dq_framework]  ============================================================
+2026-05-23 09:55:18  INFO      [dq_framework]  DQ Framework starting  |  run_id=C9FD6F43
+2026-05-23 09:55:18  INFO      [dq_framework]  ============================================================
+2026-05-23 09:55:18  INFO      [dq_framework]  RAW folder empty - generating synthetic data
+2026-05-23 09:55:18  INFO      [dq_framework]  Loading DQ config: C:\Users\ssury\Documents\my files\winning strategy\Projects\dq_framework\config\dq_config.yaml
+2026-05-23 09:55:18  INFO      [dq_framework]  Discovered 3 CSV file(s) in RAW/
+2026-05-23 09:55:18  INFO      [dq_framework.decorators]  ======================================================================
+2026-05-23 09:55:18  INFO      [dq_framework.decorators]  START  | DataValidator.run
+2026-05-23 09:55:18  INFO      [dq_framework.decorators]  ======================================================================
+2026-05-23 09:55:18  INFO      [dq_framework.validator]  [company_financials.csv] Reading: C:\Users\ssury\Documents\my files\winning strategy\Projects\dq_framework\RAW\company_financials.csv
+2026-05-23 09:55:18  INFO      [dq_framework.validator]  [company_financials.csv] Records loaded: 200
+2026-05-23 09:55:18  INFO      [dq_framework.validator]  [company_financials.csv] Checks to execute: 17
+2026-05-23 09:55:18  INFO      [dq_framework.validator]  [company_financials.csv] Running NotNullCheck   -> col='company_id'
+2026-05-23 09:55:18  DEBUG     [dq_framework.checks]  [NotNullCheck] column='company_id'
+2026-05-23 09:55:18  WARNING   [dq_framework.validator]  [company_financials.csv] [FAIL] NotNullCheck   col='company_id'  failures=10
+2026-05-23 09:55:18  INFO      [dq_framework.validator]  [company_financials.csv] Running NotNullCheck   -> col='company_name'
+2026-05-23 09:55:18  DEBUG     [dq_framework.checks]  [NotNullCheck] column='company_name'
+2026-05-23 09:55:19  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] NotNullCheck   col='company_name'
+2026-05-23 09:55:19  INFO      [dq_framework.validator]  [company_financials.csv] Running NotNullCheck   -> col='sector'
+2026-05-23 09:55:19  DEBUG     [dq_framework.checks]  [NotNullCheck] column='sector'
+2026-05-23 09:55:19  WARNING   [dq_framework.validator]  [company_financials.csv] [FAIL] NotNullCheck   col='sector'  failures=5
+2026-05-23 09:55:19  INFO      [dq_framework.validator]  [company_financials.csv] Running NotNullCheck   -> col='revenue'
+2026-05-23 09:55:19  DEBUG     [dq_framework.checks]  [NotNullCheck] column='revenue'
+2026-05-23 09:55:19  WARNING   [dq_framework.validator]  [company_financials.csv] [FAIL] NotNullCheck   col='revenue'  failures=11
+2026-05-23 09:55:19  INFO      [dq_framework.validator]  [company_financials.csv] Running NotNullCheck   -> col='net_income'
+2026-05-23 09:55:19  DEBUG     [dq_framework.checks]  [NotNullCheck] column='net_income'
+2026-05-23 09:55:19  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] NotNullCheck   col='net_income'
+2026-05-23 09:55:19  INFO      [dq_framework.validator]  [company_financials.csv] Running NotNullCheck   -> col='fiscal_year'
+2026-05-23 09:55:19  DEBUG     [dq_framework.checks]  [NotNullCheck] column='fiscal_year'
+2026-05-23 09:55:19  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] NotNullCheck   col='fiscal_year'
+2026-05-23 09:55:19  INFO      [dq_framework.validator]  [company_financials.csv] Running UniqueCheck    -> col='company_id'
+2026-05-23 09:55:19  DEBUG     [dq_framework.checks]  [UniqueCheck] column='company_id'
+2026-05-23 09:55:19  WARNING   [dq_framework.validator]  [company_financials.csv] [FAIL] UniqueCheck    col='company_id'  failures=16
+2026-05-23 09:55:19  INFO      [dq_framework.validator]  [company_financials.csv] Running DTypeCheck     -> col='company_id'
+2026-05-23 09:55:19  DEBUG     [dq_framework.checks]  [DTypeCheck] column='company_id' expected='str'
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] DTypeCheck     col='company_id'
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] Running DTypeCheck     -> col='company_name'
+2026-05-23 09:55:20  DEBUG     [dq_framework.checks]  [DTypeCheck] column='company_name' expected='str'
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] DTypeCheck     col='company_name'
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] Running DTypeCheck     -> col='sector'
+2026-05-23 09:55:20  DEBUG     [dq_framework.checks]  [DTypeCheck] column='sector' expected='str'
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] DTypeCheck     col='sector'
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] Running DTypeCheck     -> col='currency'
+2026-05-23 09:55:20  DEBUG     [dq_framework.checks]  [DTypeCheck] column='currency' expected='str'
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] DTypeCheck     col='currency'
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] Running DTypeCheck     -> col='revenue'
+2026-05-23 09:55:20  DEBUG     [dq_framework.checks]  [DTypeCheck] column='revenue' expected='float'
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] DTypeCheck     col='revenue'
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] Running DTypeCheck     -> col='net_income'
+2026-05-23 09:55:20  DEBUG     [dq_framework.checks]  [DTypeCheck] column='net_income' expected='float'
+2026-05-23 09:55:20  WARNING   [dq_framework.validator]  [company_financials.csv] [FAIL] DTypeCheck     col='net_income'  failures=6
+2026-05-23 09:55:20  INFO      [dq_framework.validator]  [company_financials.csv] Running DTypeCheck     -> col='total_assets'
+2026-05-23 09:55:20  DEBUG     [dq_framework.checks]  [DTypeCheck] column='total_assets' expected='float'
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] DTypeCheck     col='total_assets'
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [company_financials.csv] Running DTypeCheck     -> col='total_debt'
+2026-05-23 09:55:21  DEBUG     [dq_framework.checks]  [DTypeCheck] column='total_debt' expected='float'
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] DTypeCheck     col='total_debt'
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [company_financials.csv] Running DTypeCheck     -> col='roe'
+2026-05-23 09:55:21  DEBUG     [dq_framework.checks]  [DTypeCheck] column='roe' expected='float'
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] DTypeCheck     col='roe'
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [company_financials.csv] Running DTypeCheck     -> col='fiscal_year'
+2026-05-23 09:55:21  DEBUG     [dq_framework.checks]  [DTypeCheck] column='fiscal_year' expected='int'
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [company_financials.csv] [PASS] DTypeCheck     col='fiscal_year'
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [company_financials.csv] ERR file written -> C:\Users\ssury\Documents\my files\winning strategy\Projects\dq_framework\ERR\company_financials_failed.csv
+2026-05-23 09:55:21  INFO      [dq_framework.decorators]  ----------------------------------------------------------------------
+2026-05-23 09:55:21  INFO      [dq_framework.decorators]  END    | DataValidator.run                             | SUCCESS | 3007.0 ms
+2026-05-23 09:55:21  INFO      [dq_framework.decorators]  ======================================================================
+2026-05-23 09:55:21  INFO      [dq_framework.decorators]  ======================================================================
+2026-05-23 09:55:21  INFO      [dq_framework.decorators]  START  | DataValidator.run
+2026-05-23 09:55:21  INFO      [dq_framework.decorators]  ======================================================================
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Reading: C:\Users\ssury\Documents\my files\winning strategy\Projects\dq_framework\RAW\portfolio_holdings.csv
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Records loaded: 150
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Checks to execute: 14
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running NotNullCheck   -> col='holding_id'
+2026-05-23 09:55:21  DEBUG     [dq_framework.checks]  [NotNullCheck] column='holding_id'
+2026-05-23 09:55:21  WARNING   [dq_framework.validator]  [portfolio_holdings.csv] [FAIL] NotNullCheck   col='holding_id'  failures=4
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running NotNullCheck   -> col='portfolio_id'
+2026-05-23 09:55:21  DEBUG     [dq_framework.checks]  [NotNullCheck] column='portfolio_id'
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [portfolio_holdings.csv] [PASS] NotNullCheck   col='portfolio_id'
+2026-05-23 09:55:21  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running NotNullCheck   -> col='isin'
+2026-05-23 09:55:21  DEBUG     [dq_framework.checks]  [NotNullCheck] column='isin'
+2026-05-23 09:55:22  WARNING   [dq_framework.validator]  [portfolio_holdings.csv] [FAIL] NotNullCheck   col='isin'  failures=7
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running NotNullCheck   -> col='quantity'
+2026-05-23 09:55:22  DEBUG     [dq_framework.checks]  [NotNullCheck] column='quantity'
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] [PASS] NotNullCheck   col='quantity'
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running NotNullCheck   -> col='market_value'
+2026-05-23 09:55:22  DEBUG     [dq_framework.checks]  [NotNullCheck] column='market_value'
+2026-05-23 09:55:22  WARNING   [dq_framework.validator]  [portfolio_holdings.csv] [FAIL] NotNullCheck   col='market_value'  failures=9
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running UniqueCheck    -> col='holding_id'
+2026-05-23 09:55:22  DEBUG     [dq_framework.checks]  [UniqueCheck] column='holding_id'
+2026-05-23 09:55:22  WARNING   [dq_framework.validator]  [portfolio_holdings.csv] [FAIL] UniqueCheck    col='holding_id'  failures=14
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running DTypeCheck     -> col='holding_id'
+2026-05-23 09:55:22  DEBUG     [dq_framework.checks]  [DTypeCheck] column='holding_id' expected='str'
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] [PASS] DTypeCheck     col='holding_id'
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running DTypeCheck     -> col='portfolio_id'
+2026-05-23 09:55:22  DEBUG     [dq_framework.checks]  [DTypeCheck] column='portfolio_id' expected='str'
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] [PASS] DTypeCheck     col='portfolio_id'
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running DTypeCheck     -> col='isin'
+2026-05-23 09:55:22  DEBUG     [dq_framework.checks]  [DTypeCheck] column='isin' expected='str'
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] [PASS] DTypeCheck     col='isin'
+2026-05-23 09:55:22  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running DTypeCheck     -> col='asset_class'
+2026-05-23 09:55:22  DEBUG     [dq_framework.checks]  [DTypeCheck] column='asset_class' expected='str'
+2026-05-23 09:55:23  INFO      [dq_framework.validator]  [portfolio_holdings.csv] [PASS] DTypeCheck     col='asset_class'
+2026-05-23 09:55:23  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running DTypeCheck     -> col='quantity'
+2026-05-23 09:55:23  DEBUG     [dq_framework.checks]  [DTypeCheck] column='quantity' expected='int'
+2026-05-23 09:55:23  WARNING   [dq_framework.validator]  [portfolio_holdings.csv] [FAIL] DTypeCheck     col='quantity'  failures=5
+2026-05-23 09:55:23  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running DTypeCheck     -> col='price'
+2026-05-23 09:55:23  DEBUG     [dq_framework.checks]  [DTypeCheck] column='price' expected='float'
+2026-05-23 09:55:23  INFO      [dq_framework.validator]  [portfolio_holdings.csv] [PASS] DTypeCheck     col='price'
+2026-05-23 09:55:23  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running DTypeCheck     -> col='market_value'
+2026-05-23 09:55:23  DEBUG     [dq_framework.checks]  [DTypeCheck] column='market_value' expected='float'
+2026-05-23 09:55:23  INFO      [dq_framework.validator]  [portfolio_holdings.csv] [PASS] DTypeCheck     col='market_value'
+2026-05-23 09:55:23  INFO      [dq_framework.validator]  [portfolio_holdings.csv] Running DTypeCheck     -> col='as_of_date'
+2026-05-23 09:55:23  DEBUG     [dq_framework.checks]  [DTypeCheck] column='as_of_date' expected='date'
+2026-05-23 09:55:23  INFO      [dq_framework.validator]  [portfolio_holdings.csv] [PASS] DTypeCheck     col='as_of_date'
+2026-05-23 09:55:23  INFO      [dq_framework.validator]  [portfolio_holdings.csv] ERR file written -> C:\Users\ssury\Documents\my files\winning strategy\Projects\dq_framework\ERR\portfolio_holdings_failed.csv
+2026-05-23 09:55:23  INFO      [dq_framework.decorators]  ----------------------------------------------------------------------
+2026-05-23 09:55:23  INFO      [dq_framework.decorators]  END    | DataValidator.run                             | SUCCESS | 2355.7 ms
+2026-05-23 09:55:23  INFO      [dq_framework.decorators]  ======================================================================
+2026-05-23 09:55:23  INFO      [dq_framework.decorators]  ======================================================================
+2026-05-23 09:55:23  INFO      [dq_framework.decorators]  START  | DataValidator.run
+2026-05-23 09:55:23  INFO      [dq_framework.decorators]  ======================================================================
+2026-05-23 09:55:23  INFO      [dq_framework.validator]  [transactions.csv] Reading: C:\Users\ssury\Documents\my files\winning strategy\Projects\dq_framework\RAW\transactions.csv
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] Records loaded: 300
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] Checks to execute: 12
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] Running NotNullCheck   -> col='transaction_id'
+2026-05-23 09:55:24  DEBUG     [dq_framework.checks]  [NotNullCheck] column='transaction_id'
+2026-05-23 09:55:24  WARNING   [dq_framework.validator]  [transactions.csv] [FAIL] NotNullCheck   col='transaction_id'  failures=12
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] Running NotNullCheck   -> col='account_id'
+2026-05-23 09:55:24  DEBUG     [dq_framework.checks]  [NotNullCheck] column='account_id'
+2026-05-23 09:55:24  WARNING   [dq_framework.validator]  [transactions.csv] [FAIL] NotNullCheck   col='account_id'  failures=16
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] Running NotNullCheck   -> col='amount'
+2026-05-23 09:55:24  DEBUG     [dq_framework.checks]  [NotNullCheck] column='amount'
+2026-05-23 09:55:24  WARNING   [dq_framework.validator]  [transactions.csv] [FAIL] NotNullCheck   col='amount'  failures=12
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] Running NotNullCheck   -> col='transaction_date'
+2026-05-23 09:55:24  DEBUG     [dq_framework.checks]  [NotNullCheck] column='transaction_date'
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] [PASS] NotNullCheck   col='transaction_date'
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] Running UniqueCheck    -> col='transaction_id'
+2026-05-23 09:55:24  DEBUG     [dq_framework.checks]  [UniqueCheck] column='transaction_id'
+2026-05-23 09:55:24  WARNING   [dq_framework.validator]  [transactions.csv] [FAIL] UniqueCheck    col='transaction_id'  failures=20
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] Running DTypeCheck     -> col='transaction_id'
+2026-05-23 09:55:24  DEBUG     [dq_framework.checks]  [DTypeCheck] column='transaction_id' expected='str'
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] [PASS] DTypeCheck     col='transaction_id'
+2026-05-23 09:55:24  INFO      [dq_framework.validator]  [transactions.csv] Running DTypeCheck     -> col='account_id'
+2026-05-23 09:55:24  DEBUG     [dq_framework.checks]  [DTypeCheck] column='account_id' expected='str'
+2026-05-23 09:55:25  INFO      [dq_framework.validator]  [transactions.csv] [PASS] DTypeCheck     col='account_id'
+2026-05-23 09:55:25  INFO      [dq_framework.validator]  [transactions.csv] Running DTypeCheck     -> col='transaction_type'
+2026-05-23 09:55:25  DEBUG     [dq_framework.checks]  [DTypeCheck] column='transaction_type' expected='str'
+2026-05-23 09:55:25  INFO      [dq_framework.validator]  [transactions.csv] [PASS] DTypeCheck     col='transaction_type'
+2026-05-23 09:55:25  INFO      [dq_framework.validator]  [transactions.csv] Running DTypeCheck     -> col='amount'
+2026-05-23 09:55:25  DEBUG     [dq_framework.checks]  [DTypeCheck] column='amount' expected='float'
+2026-05-23 09:55:25  WARNING   [dq_framework.validator]  [transactions.csv] [FAIL] DTypeCheck     col='amount'  failures=7
+2026-05-23 09:55:25  INFO      [dq_framework.validator]  [transactions.csv] Running DTypeCheck     -> col='currency'
+2026-05-23 09:55:25  DEBUG     [dq_framework.checks]  [DTypeCheck] column='currency' expected='str'
+2026-05-23 09:55:25  INFO      [dq_framework.validator]  [transactions.csv] [PASS] DTypeCheck     col='currency'
+2026-05-23 09:55:25  INFO      [dq_framework.validator]  [transactions.csv] Running DTypeCheck     -> col='transaction_date'
+2026-05-23 09:55:25  DEBUG     [dq_framework.checks]  [DTypeCheck] column='transaction_date' expected='date'
+2026-05-23 09:55:26  INFO      [dq_framework.validator]  [transactions.csv] [PASS] DTypeCheck     col='transaction_date'
+2026-05-23 09:55:26  INFO      [dq_framework.validator]  [transactions.csv] Running DTypeCheck     -> col='status'
+2026-05-23 09:55:26  DEBUG     [dq_framework.checks]  [DTypeCheck] column='status' expected='str'
+2026-05-23 09:55:26  INFO      [dq_framework.validator]  [transactions.csv] [PASS] DTypeCheck     col='status'
+2026-05-23 09:55:26  INFO      [dq_framework.validator]  [transactions.csv] ERR file written -> C:\Users\ssury\Documents\my files\winning strategy\Projects\dq_framework\ERR\transactions_failed.csv
+2026-05-23 09:55:26  INFO      [dq_framework.decorators]  ----------------------------------------------------------------------
+2026-05-23 09:55:26  INFO      [dq_framework.decorators]  END    | DataValidator.run                             | SUCCESS | 2333.9 ms
+2026-05-23 09:55:26  INFO      [dq_framework.decorators]  ======================================================================

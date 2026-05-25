@@ -1,0 +1,66 @@
+    # ─────────────────────────────────────────────────────────────────────────────
+# config/dq_config.yaml
+#
+# Per-file keys:
+#   not_null_columns : columns that must never be NULL / empty / whitespace
+#   unique_columns   : columns whose values must be unique across the dataset (excluding nulls)
+#   dtype_columns    : column → expected type (int | float | str | date)
+# ─────────────────────────────────────────────────────────────────────────────
+
+company_financials:
+  not_null_columns:
+    - company_id
+    - company_name
+    - sector
+    - revenue
+    - net_income
+    - fiscal_year
+  unique_columns:
+    - company_id
+  dtype_columns:
+    company_id:   str
+    company_name: str
+    sector:       str
+    currency:     str
+    revenue:      float
+    net_income:   float
+    total_assets: float
+    total_debt:   float
+    roe:          float
+    fiscal_year:  int
+
+transactions:
+  not_null_columns:
+    - transaction_id
+    - account_id
+    - amount
+    - transaction_date
+  unique_columns:
+    - transaction_id
+  dtype_columns:
+    transaction_id:   str
+    account_id:       str
+    transaction_type: str
+    amount:           float
+    currency:         str
+    transaction_date: date
+    status:           str
+
+portfolio_holdings:
+  not_null_columns:
+    - holding_id
+    - portfolio_id
+    - isin
+    - quantity
+    - market_value
+  unique_columns:
+    - holding_id
+  dtype_columns:
+    holding_id:   str
+    portfolio_id: str
+    isin:         str
+    asset_class:  str
+    quantity:     int
+    price:        float
+    market_value: float
+    as_of_date:   date
